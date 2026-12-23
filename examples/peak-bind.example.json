@@ -1,0 +1,31 @@
+{
+    "schedule": {
+        "timezone": "UTC",
+        "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+        "windows": [
+            { "start": "01:00", "end": "04:00" },
+            { "start": "06:00", "end": "10:00" }
+        ],
+        "holidays": [],
+        "excludedDates": []
+    },
+    "endpoints": {
+        "opencode": "opencode-go/deepseek-v4.1-flash",
+        "vercel": "vercel-ai-gateway/deepseek/deepseek-v4.1-flash"
+    },
+    "failover": {
+        "enabled": false
+    },
+    "profiles": [
+        {
+            "provider": "peak-bind",
+            "id": "deepseek-v4.1-flash-1214",
+            "name": "DS V4.1 Flash 1214 (opencode + vercel)",
+            "thinkingLevels": ["low", "high", "max"],
+            "contextWindow": 1000000,
+            "maxTokens": 384000,
+            "main": "opencode",
+            "peak": "vercel"
+        }
+    ]
+}

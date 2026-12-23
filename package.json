@@ -1,0 +1,29 @@
+{
+    "name": "pi-peak-bind",
+    "version": "1.0.0",
+    "description": "Pi extension that pins each chat to one main or peak provider endpoint, chosen once from configurable peak-hour windows.",
+    "keywords": [
+        "pi-package",
+        "pi-extension",
+        "pi-coding-agent",
+        "virtual-model",
+        "peak-hours",
+        "endpoint-pinning",
+        "sticky-routing",
+        "time-based-routing",
+        "llm",
+        "deepseek"
+    ],
+    "license": "MIT",
+    "type": "module",
+    "pi": {
+        "extensions": ["./src/extension.ts"]
+    },
+    "files": ["src", "examples", "README.md"],
+    "scripts": {
+        "test": "node --test test/schedule.test.ts test/config.test.ts test/router.test.ts"
+    },
+    "peerDependencies": {
+        "@earendil-works/pi-coding-agent": "*"
+    }
+}

@@ -15,7 +15,7 @@ With the example config, Pi shows one virtual model:
 - Virtual profile: `peak-bind/deepseek-v4.1-flash-1214`
 - Display name: `DS V4.1 Flash 1214 (opencode + vercel)`
 - Off-peak/main endpoint: `opencode-go/deepseek-v4.1-flash`
-- Peak endpoint: `vercel-ai-gateway/deepseek/deepseek-v4.1-flash`
+- Peak endpoint: `vercel-ai-gateway/deepseek/deepseek-v4.1-flash-1214`
 - Peak schedule: `UTC`, Monday to Friday, `01:00-04:00` and `06:00-10:00`
 
 Pi's `/model` picker shows the display name next to the model ID. `pi --list-models` prints the
@@ -143,8 +143,8 @@ An endpoint can use one of three forms.
 
 1. **Provider/model string.** Write `"provider/model"`. The split happens at the first slash only.
    This lets the model part contain more slashes, which Vercel gateway IDs need. For example,
-   `"vercel-ai-gateway/deepseek/deepseek-v4.1-flash"` means provider `vercel-ai-gateway` and model
-   `deepseek/deepseek-v4.1-flash`.
+   `"vercel-ai-gateway/deepseek/deepseek-v4.1-flash-1214"` means provider `vercel-ai-gateway` and
+   model `deepseek/deepseek-v4.1-flash-1214`.
 2. **Named reference.** Use a key from top-level `endpoints`, for example `"peak": "vercel"`.
    Named values can be provider/model strings or inline endpoint objects. References must not form
    a cycle.

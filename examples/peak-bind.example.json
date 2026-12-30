@@ -11,7 +11,7 @@
     },
     "endpoints": {
         "opencode": "opencode-go/deepseek-v4.1-flash",
-        "vercel": "vercel-ai-gateway/deepseek/deepseek-v4.1-flash"
+        "vercel": "vercel-ai-gateway/deepseek/deepseek-v4.1-flash-1214"
     },
     "failover": {
         "enabled": false

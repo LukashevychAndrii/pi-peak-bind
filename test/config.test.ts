@@ -48,7 +48,7 @@ test("example config parses into the DeepSeek profile and UTC Mon-Fri schedule",
     assert.equal(profile.id, "deepseek-v4.1-flash-1214");
     assert.equal(profile.name, "DS V4.1 Flash 1214 (opencode + vercel)");
     assert.equal(describeEndpoint(profile.main), "opencode-go/deepseek-v4.1-flash");
-    assert.equal(describeEndpoint(profile.peak), "vercel-ai-gateway/deepseek/deepseek-v4.1-flash");
+    assert.equal(describeEndpoint(profile.peak), "vercel-ai-gateway/deepseek/deepseek-v4.1-flash-1214");
     assert.equal(profile.main.kind, "catalog");
     assert.equal(profile.peak.kind, "catalog");
     assert.deepEqual(profile.schedule.weekdays, [1, 2, 3, 4, 5]);

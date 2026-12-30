@@ -1,6 +1,6 @@
 {
     "name": "pi-peak-bind",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "Pi extension that pins each chat to one main or peak provider endpoint, chosen once from configurable peak-hour windows.",
     "repository": {
         "type": "git",

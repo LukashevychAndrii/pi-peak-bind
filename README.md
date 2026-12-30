@@ -26,16 +26,38 @@ to the string you want to see there.
 
 This is a normal Pi package. `package.json` points Pi to `./src/extension.ts`.
 
-```bash
-# install this local package into ~/.pi/agent/settings.json
-pi install ./
+### Install from npm
 
-# or load it once without changing settings
+```bash
+# install into ~/.pi/agent/settings.json
+pi install npm:pi-peak-bind
+```
+
+### Install from GitHub
+
+```bash
+# latest main branch
+pi install git:github.com/LukashevychAndrii/pi-peak-bind
+
+# or pin a release tag
+pi install git:github.com/LukashevychAndrii/pi-peak-bind@v1.0.2
+```
+
+Both installs add the package to `~/.pi/agent/settings.json`. Update it later with
+`pi update --extensions`.
+
+For a one-off run without changing settings:
+
+```bash
+# from npm
+pi -e npm:pi-peak-bind --list-models
+
+# from a local checkout
 pi -e ./src/extension.ts --list-models
 ```
 
-Next, copy `examples/peak-bind.example.json` to your Pi agent directory and name it
-`peak-bind.json`.
+Next, copy `examples/peak-bind.example.json` from this repository (or from the installed package)
+to your Pi agent directory and name it `peak-bind.json`.
 
 ```text
 # default path on Windows:
